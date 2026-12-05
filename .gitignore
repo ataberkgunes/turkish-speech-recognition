@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
+recordings/
+*.wav
+*.flac
+*.mp3
+data/
+checkpoints/
+recheck_results/
+recheck_export/
+reports/

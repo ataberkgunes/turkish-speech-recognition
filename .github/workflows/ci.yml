@@ -1,0 +1,20 @@
+name: Speech recognition smoke tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU inference dependencies
+        run: |
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements-inference.txt
+      - name: Check source syntax
+        run: python -m compileall -q -x '/\.git/' .
+      - name: Verify exported model and decoder
+        run: python -m unittest discover -s tests -v
