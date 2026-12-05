@@ -116,4 +116,8 @@ tests/                          Inference smoke tests
 
 ## Attribution and distribution
 
-Developed by Ataberk Güneş as a computer engineering course project (2026). FLEURS is distributed by Google under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see its [dataset card](https://huggingface.co/datasets/google/fleurs) for attribution and citation details. The model and 4-gram counts were trained/derived from the Turkish subset. No raw FLEURS dataset or personal voice recordings are bundled. Confirm permission to distribute the course project and its model artifacts before making the repository public or applying an open-source license.
+Developed by Ataberk Güneş as a computer engineering course project (2026). FLEURS is distributed by Google under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see its [dataset card](https://huggingface.co/datasets/google/fleurs) for attribution and citation details. The model and 4-gram counts were trained/derived from the Turkish subset. No raw FLEURS dataset or personal voice recordings are bundled. The MIT license below applies only to original code and documentation authored for this project. It does not relicense FLEURS or third-party material. The exported model weights and dataset-derived language-model artifacts are not covered by the MIT license; their distribution remains subject to applicable source-data terms and permissions.
+
+## License
+
+Original project code and documentation are licensed under the [MIT License](LICENSE). See Attribution and distribution above for the separate scope of model and dataset-derived artifacts.
