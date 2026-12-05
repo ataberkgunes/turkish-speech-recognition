@@ -1,0 +1,11 @@
+Experiment,Configuration,FFT Size,Window Length,Hop Length,Mel Bands,Frequency Bands,Time Frames
+fft_comparison.png,FFT Size = 512,512,400,160,80,80,501
+fft_comparison.png,FFT Size = 1024,1024,400,160,80,80,501
+window_comparison.png,Window Length = 256,512,256,160,80,80,501
+window_comparison.png,Window Length = 400,512,400,160,80,80,501
+hop_comparison.png,Hop Length = 80,512,400,80,80,80,1001
+hop_comparison.png,Hop Length = 160,512,400,160,80,80,501
+hop_comparison.png,Hop Length = 320,512,400,320,80,80,251
+mel_comparison.png,Mel Bands = 40,512,400,160,40,40,501
+mel_comparison.png,Mel Bands = 80,512,400,160,80,80,501
+mel_comparison.png,Mel Bands = 128,512,400,160,128,128,501

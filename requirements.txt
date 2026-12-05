@@ -1,0 +1,14 @@
+
+numpy
+scipy
+matplotlib
+librosa
+sounddevice
+soundfile
+pandas
+torch
+torchaudio
+pyarrow
+jiwer
+tqdm
+requests

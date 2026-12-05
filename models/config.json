@@ -1,0 +1,18 @@
+{
+    "architecture": "CNN-BiLSTM-CTC",
+    "sample_rate": 16000,
+    "n_fft": 512,
+    "win_length": 400,
+    "hop_length": 160,
+    "n_mels": 80,
+    "num_classes": 55,
+    "blank_id": 0,
+    "unk_id": 1,
+    "beam_width": 10,
+    "top_k": 8,
+    "lm_weight": 0.5,
+    "ngram_order": 4,
+    "window": "hann",
+    "top_db": 80,
+    "feature_normalization": true
+}
